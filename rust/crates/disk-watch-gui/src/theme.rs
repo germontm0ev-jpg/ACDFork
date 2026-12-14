@@ -171,7 +171,7 @@ pub fn setup_fonts(ctx: &egui::Context) {
     );
 
     let proportional: Vec<&'static str> = match i18n::lang() {
-        Lang::En => [latin, cjk].into_iter().flatten().collect(),
+        Lang::En | Lang::Ru => [latin, cjk].into_iter().flatten().collect(),
         Lang::Zh => [cjk, latin].into_iter().flatten().collect(),
     };
     let monospace: Vec<&'static str> = [mono, cjk].into_iter().flatten().collect();
