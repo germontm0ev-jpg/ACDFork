@@ -116,6 +116,8 @@ impl<'a> IntoRussian for &'a str { fn into_russian(self) -> Self { russian_stati
 impl IntoRussian for String { fn into_russian(self) -> Self { if let Some(v)=russian_static(&self) { v.to_string() } else { russian_dynamic(self) } } }
 fn russian_static(text: &str) -> Option<&'static str> {
     match text {
+        "(no script output)" => Some("(скрипт не вывел данных)"),
+        "8.5MB/s sustained 5s\npwsh=7.9 | edge=0.3" => Some("8,5 МБ/с в течение 5 с\npwsh=7.9 | edge=0.3"),
         "1 hour" => Some("1 час"),
         "180s window" => Some("Окно 180 с"),
         "24 hours" => Some("24 часа"),
@@ -522,6 +524,14 @@ mod tests {
         assert_eq!(Lang::Ru.native_name(), "Русский");
         let rendered = with_lang(Lang::Ru, || crate::tr!("中文", "Language"));
         assert_eq!(rendered, "Язык");
+    }
+
+    #[test]
+    fn russian_dynamic_strings_are_translated() {
+        let rendered = with_lang(Lang::Ru, || {
+            crate::tr!("写盘".to_string(), format!("disk write {:.1} MB/s", 4.2))
+        });
+        assert_eq!(rendered, "Запись диска: 4.2 МБ/с");
     }
 
     #[test]
