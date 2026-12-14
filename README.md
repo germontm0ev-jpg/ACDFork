@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="README.zh-CN.md">中文</a> ·
+  <a href="README.ru.md">Русский</a> ·
   <a href="https://github.com/FishBottle7/ACDF/releases">Download</a> ·
   <a href="LICENSE">MIT</a>
 </p>
@@ -11,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/built%20with-Rust-CE412B?logo=rust&logoColor=white" alt="Built with Rust">
-  <img src="https://img.shields.io/badge/UI-English%20%C2%B7%20%E4%B8%AD%E6%96%87-4f46e5" alt="English and Chinese interface">
+  <img src="https://img.shields.io/badge/UI-English%20%C2%B7%20%E4%B8%AD%E6%96%87%20%C2%B7%20%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-4f46e5" alt="English, Chinese and Russian interface">
   <a href="https://linux.do"><img src="https://img.shields.io/badge/community-linux.do-f5a623" alt="linux.do"></a>
   <img src="https://img.shields.io/badge/licence-MIT-0f766e" alt="MIT licence">
 </p>
