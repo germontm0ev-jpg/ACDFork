@@ -116,6 +116,7 @@ impl<'a> IntoRussian for &'a str { fn into_russian(self) -> Self { russian_stati
 impl IntoRussian for String { fn into_russian(self) -> Self { if let Some(v)=russian_static(&self) { v.to_string() } else { russian_dynamic(self) } } }
 fn russian_static(text: &str) -> Option<&'static str> {
     match text {
+        "Keeps measuring, ranking and recording, but sends no system notification. The tray menu toggles it too." => Some("Продолжает измерения, построение рейтинга и запись истории, но не отправляет системные уведомления. Режим также переключается через меню в системном трее."),
         "(no script output)" => Some("(скрипт не вывел данных)"),
         "8.5MB/s sustained 5s\npwsh=7.9 | edge=0.3" => Some("8,5 МБ/с в течение 5 с\npwsh=7.9 | edge=0.3"),
         "1 hour" => Some("1 час"),
