@@ -441,6 +441,7 @@ fn russian_dynamic(text: String) -> String {
     if let Some(rest)=text.strip_prefix("Protected · observers "){return format!("Защита включена · наблюдателей {rest}");}
     if let Some(rest)=text.strip_prefix("trigger verified · observers "){return format!("Триггер проверен · наблюдателей {rest}");}
     if let Some(rest)=text.strip_prefix("Cannot open the watcher window: "){return format!("Не удалось открыть окно наблюдения: {rest}");}
+    if let Some(rest)=text.strip_prefix("Retired dangerous experiment: "){return format!("Отключённый опасный эксперимент: {rest}");}
     if let Some(rest)=text.strip_prefix("Added "){return format!("Добавлено: {rest}");}
     if let Some(rest)=text.strip_prefix("Removed "){return format!("Удалено: {rest}");}
     if let Some(rest)=text.strip_prefix("Written · last "){return format!("Записано за период: {rest}");}
