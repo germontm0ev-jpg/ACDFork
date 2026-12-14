@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="README.md">English</a> ·
+  <a href="README.ru.md">Русский</a> ·
   <a href="https://github.com/FishBottle7/ACDF/releases">下载</a> ·
   <a href="LICENSE">MIT</a>
 </p>
