@@ -27,7 +27,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path "$stage/rust/target/release" | Out-Null
           New-Item -ItemType Directory -Force -Path "$stage/assets" | Out-Null
           # DiskWatch.psm1 is what the diskwatch:// whitelist handler imports.
-          Copy-Item Install.ps1, ACDF-Run.ps1, query.ps1, DiskWatch.psm1, LICENSE, README.md, README.zh-CN.md $stage
+          Copy-Item Install.ps1, ACDF-Run.ps1, query.ps1, DiskWatch.psm1, LICENSE, README.md, README.zh-CN.md, README.ru.md $stage
           Copy-Item -Recurse lib, tools $stage
           Copy-Item assets/icon.ico, assets/icon.png "$stage/assets"
           foreach ($exe in 'acdf-gui', 'acdf-daemon', 'acdf', 'acdf-guardian', 'acdf-etw-verify') {
